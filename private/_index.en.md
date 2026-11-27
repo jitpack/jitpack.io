@@ -83,13 +83,15 @@ Add the token to project.clj as the username:
 
 ## Bitbucket
 
-To use JitPack with Bitbucket private repositories you need to create an [API Token](https://support.atlassian.com/bitbucket-cloud/docs/create-an-api-token/). The minimum scope that the token requires is **read:repository:bitbucket**. If you'd like to use Artifact Sharing then the required scope is **write:repository:bitbucket**.
+To use JitPack with Bitbucket private repositories you need to create an [API Token](https://support.atlassian.com/bitbucket-cloud/docs/create-an-api-token/). The minimum scopes that the token requires are **read:repository:bitbucket** and **read:user:bitbucket**. If you'd like to use Artifact Sharing then the required scope is **write:repository:bitbucket**.
 
 In order to Look Up and manage Bitbucket repositories you should add the App Password to your JitPack account:
 
 1. Sign In on https://jitpack.io
 2. Click on your username (https://jitpack.io/w/user)
-3. Enter your Bitbucket email and API Token
+3. Enter your Bitbucket **email** and API Token
+
+**Note:** Use the email address of your Atlassian account, not your Bitbucket username. API Tokens only work with the email address.
 
 Your user page also shows your access token that you should use in your build tool (Gradle/Maven/Sbt).
 
